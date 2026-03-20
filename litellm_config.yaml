@@ -1,0 +1,5 @@
+model_list:
+- litellm_params:
+    drop_params: true
+    model: bedrock/qwen.qwen3-coder-30b-a3b-v1:0
+  model_name: coding-model
